@@ -1,0 +1,21 @@
+# Insights e Aprendizados
+
+Durante o laboratório foi possível observar alguns pontos importantes:
+
+## 1️⃣ Facilidade de uso
+As ferramentas do Azure possuem interface intuitiva, permitindo testar modelos de IA sem necessidade de programação.
+
+## 2️⃣ Aplicação em negócios
+Essas soluções podem ser usadas para analisar feedback de clientes automaticamente.
+
+## 3️⃣ Automação de atendimento
+Com Speech + Language é possível criar assistentes virtuais completos.
+
+Exemplo:
+Cliente fala → sistema converte em texto → IA interpreta → gera resposta.
+
+## 4️⃣ Escalabilidade
+Como é um serviço em nuvem, pode ser utilizado em aplicações de grande escala.
+
+## 5️⃣ Integração com APIs
+Todas as funcionalidades também estão disponíveis via API, permitindo integração com sistemas e aplicações.
