@@ -1,0 +1,31 @@
+# Azure Language Studio
+
+## 📌 O que é
+O Language Studio permite analisar textos utilizando IA para extrair informações e compreender linguagem natural.
+
+## 🔧 Testes realizados
+
+### Análise de Sentimento
+
+Entrada:
+"O atendimento foi muito rápido e eficiente."
+
+Resultado:
+Sentimento positivo.
+
+### Extração de Entidades
+
+Entrada:
+"João trabalha na Microsoft desde 2020."
+
+Entidades identificadas:
+- Pessoa: João
+- Organização: Microsoft
+- Data: 2020
+
+## 🧠 Observações
+
+A ferramenta consegue identificar:
+- emoções em textos
+- entidades importantes
+- palavras-chave
