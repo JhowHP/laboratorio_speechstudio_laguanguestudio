@@ -1,0 +1,30 @@
+# Azure Speech Studio
+
+## 📌 O que é
+O Azure Speech Studio é uma ferramenta da Microsoft que permite trabalhar com reconhecimento e síntese de voz utilizando inteligência artificial.
+
+## 🔧 Testes realizados
+
+### Speech to Text
+Conversão de fala em texto.
+
+Exemplo:
+Áudio falado → Texto gerado automaticamente.
+
+Observações:
+- Boa precisão em ambientes com pouco ruído
+- Reconhece pontuação básica automaticamente
+
+### Text to Speech
+Transformação de texto em áudio com voz natural.
+
+Observações:
+- Diversas vozes disponíveis
+- Suporte a múltiplos idiomas
+
+## 🧠 Aprendizado
+
+A ferramenta pode ser utilizada para criar:
+- assistentes virtuais
+- sistemas de transcrição automática
+- automação de atendimento por voz
